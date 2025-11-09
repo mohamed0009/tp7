@@ -11,28 +11,21 @@ This project is a RESTful web service built using **JAX-RS (Jersey)** and **Spri
 ## Screenshots
 
 ### Application Running
-![Application Console](screenshots/app-running.png)
+![Application Console](image.png)
 
 ### H2 Database Console
-![H2 Console Login](screenshots/h2-console-login.png)
-![H2 Database Tables](screenshots/h2-database.png)
+![H2 Console Login](image1.png)
 
 ### API Testing
 
 #### GET All Accounts
-![GET All Accounts](screenshots/get-all-accounts.png)
-
-#### GET Account by ID
-![GET Account by ID](screenshots/get-account-by-id.png)
+![GET All Accounts](image2.png)
 
 #### POST - Create Account
-![POST Create Account](screenshots/post-create-account.png)
+![POST Create Account](image3.png)
 
 #### PUT - Update Account
-![PUT Update Account](screenshots/put-update-account.png)
-
-#### DELETE Account
-![DELETE Account](screenshots/delete-account.png)
+![PUT Update Account](image4.png)
 
 ## Technologies Used
 - **Spring Boot 3.5.7**
